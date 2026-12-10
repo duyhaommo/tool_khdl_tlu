@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+openpyxl
+PyQt6
+PyQt6-WebEngine
+pyinstaller

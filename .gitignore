@@ -1,0 +1,23 @@
+# Môi trường ảo - mỗi người tự tạo bằng: python3 -m venv .venv
+.venv/
+venv/
+
+# File tạm của Python
+__pycache__/
+*.pyc
+
+# File app xuất ra
+ket_qua/*
+!ket_qua/.gitkeep
+
+# Kết quả đóng gói PyInstaller
+build/
+dist/
+*.spec
+
+# File rác của Mac / Windows
+.DS_Store
+Thumbs.db
+
+# File sao lưu
+*.bak
